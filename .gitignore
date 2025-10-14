@@ -1,0 +1,49 @@
+# General system files
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
+*.log
+
+# VS Code and other IDEs
+.vscode/
+.idea/
+
+# GitHub Codespaces
+.codespaces/
+
+# macOS
+*.swp
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Dependency directories
+bower_components/
+
+# Environment files
+.env
+
+# Others (can be added based on your specific project needs)
+*.out
+*.class
+*.jar
